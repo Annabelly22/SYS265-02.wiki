@@ -39,3 +39,8 @@ launch the VM. Go ahead and configure the VM. From IPV4 Properties on the ethern
 On the WKS01, navigate to fw01's IP LAN IP address and (bypass any certificate warning). The default username/password is admin/pfsense. The following are screens where you need to change the default:<br><br>
 
 <img width="634" alt="image" src="https://user-images.githubusercontent.com/89802550/215869434-87b21f7b-acb8-4726-8c78-510fa9b6c53b.png">
+
+<img width="629" alt="image" src="https://user-images.githubusercontent.com/89802550/215869714-b7679819-17b2-4b40-bc7d-ab77b0955312.png">
+
+<img width="628" alt="image" src="https://user-images.githubusercontent.com/89802550/215869791-7c98b0f1-123f-4814-aff2-3a99c7c9bc3d.png">
+ 
