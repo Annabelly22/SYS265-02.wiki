@@ -14,3 +14,26 @@ To build a server environment consisting of a routed network (LAN and WAN) as we
 	• Use powershell to install Active Directory and create a new Forest with a Domain Name of yourfirstname.local (not hermione.local) on AD01.
 
 When done, your Windows 10 system, WKS01, should be able to ping your LAN's default gateway 10.0.5.2 and resolve and ping google.com.
+
+<h2>Environment configuration </h2>
+<h3>Configuring FW01</h3>
+To configure the FW01 firewall which is the pfSense router, firewall as well as the gateway that routes traffic between the private network and your public network. In the system setting configuration before switching on the FW01 VM two network interfaces are enabled. The first network adapter is assigned to WAN and the second is assigned to the LAN-your name network.  When configuring the ip and network addresses in the firewall terminal, the following apply:<br><br>
+
+VLANs are not used
+VMX0/em0 and VMX1/em1 are WAN and LAN respectively<br>
+The WAN interface will be set to the preferred IP, while the LAN IP will be set to 10.0.5.2/24<br>
+The WAN upstream gateway address should be set.<br>
+IPv6 on WAN and LAN will not be used.<br>
+The firewall for DHCP on the LAN will not be used for now.<br>
+
+This link provides more information on settings up the firewall VM:<br>
+https://drive.google.com/file/d/1a-Kwc611NmL5LO5RuOpHpx0TWYslicZX/view?pli=1 
+
+To finish configuring the firewall, you will need to go to a GUI which in this case would be wks01-annabel.
+
+<h1>Configuring WKS01-ANNABEL</h1>
+Your VM should only be connected to the LAN. Turn your wks01 VM on and open up a console. This may take some time the first time you
+launch the VM. Go ahead and configure the VM. From IPV4 Properties on the ethernet, you can set the IP, subnet, default gateway, and DNS. The wks01 system at this point will not be connected to the internet, the firewall FW01(Pfsense) needs to be configured from a browser on the system to make this happen.
+
+<h2>Configuring FW01(Pfsense) within WKS01</h2>
+On the WKS01, navigate to fw01's IP LAN IP address and (bypass any certificate warning). The default username/password is admin/pfsense. The following are screens where you need to change the default.
