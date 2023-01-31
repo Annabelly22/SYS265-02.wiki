@@ -36,7 +36,7 @@ Your VM should only be connected to the LAN. Turn your wks01 VM on and open up a
 launch the VM. Go ahead and configure the VM. From IPV4 Properties on the ethernet, you can set the IP, subnet, default gateway, and DNS. The wks01 system at this point will not be connected to the internet, the firewall FW01(Pfsense) needs to be configured from a browser on the system to make this happen.
 
 <h2>Configuring FW01(Pfsense) within WKS01</h2>
-On the WKS01, navigate to fw01's IP LAN IP address and (bypass any certificate warning). The default username/password is admin/pfsense. The following are screens where you need to change the default:<br><br>
+On the WKS01, navigate to fw01's IP LAN IP address which takes you to the FW wizard and (bypass any certificate warning)Navigate to https://10.0.5.2 and login using admin/pfsense. The default username/password is admin/pfsense. The following are screens where you need to change the default:<br><br>
 
 <img width="634" alt="image" src="https://user-images.githubusercontent.com/89802550/215869434-87b21f7b-acb8-4726-8c78-510fa9b6c53b.png">
 
@@ -44,3 +44,12 @@ On the WKS01, navigate to fw01's IP LAN IP address and (bypass any certificate w
 
 <img width="628" alt="image" src="https://user-images.githubusercontent.com/89802550/215869791-7c98b0f1-123f-4814-aff2-3a99c7c9bc3d.png">
  
+<br><br>
+<h2>Getting WKS01 up and Running</h2>
+To set up the WKS01 system on start up, the following should be done:
+Go through the normal configuration steps:
+* During 1st boot, the setup asks to “Connect Now to Save Time Later” > Select No
+* Username: yourname (you may need to add a new local administrative user)
+* Adjust your privacy settings by turning everything off when prompted
+* Give wks01 a static IP address of 10.0.5.100, netmask of 255.255.255.0 and a gateway and DNS of 10.0.5.2 (your fw01 LAN interface).  
+* Give your system a hostname of wks01-yourname.
