@@ -46,10 +46,10 @@ On the WKS01, navigate to fw01's IP LAN IP address which takes you to the FW wiz
  
 <br><br>
 <h2>Getting WKS01 up and Running</h2>
-To set up the WKS01 system on start up, the following should be done:
-Go through the normal configuration steps:
-* During 1st boot, the setup asks to “Connect Now to Save Time Later” > Select No
-* Username: yourname (you may need to add a new local administrative user)
-* Adjust your privacy settings by turning everything off when prompted
-* Give wks01 a static IP address of 10.0.5.100, netmask of 255.255.255.0 and a gateway and DNS of 10.0.5.2 (your fw01 LAN interface).  
-* Give your system a hostname of wks01-yourname.
+To set up the WKS01 system on start up, the following should be done:<br>
+Go through the normal configuration steps:<br>
+* During 1st boot, the setup asks to “Connect Now to Save Time Later” > Select No<br>
+* Username: yourname (you may need to add a new local administrative user)<br>
+* Adjust your privacy settings by turning everything off when prompted<br>
+* Give wks01 a static IP address of 10.0.5.100, netmask of 255.255.255.0 and a gateway and DNS of 10.0.5.2 (your fw01 LAN interface).  <br>
+* Give your system a hostname of wks01-yourname.<br>
