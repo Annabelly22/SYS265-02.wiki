@@ -61,6 +61,3 @@ https://github.com/docker/awesome-compose/tree/master/wordpress-mysql
 The following link walks through setting up docker on ubuntu:<br>
 https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04
 
-The differences in adding a sudo user as well as 
-some of the frequently used docker command you have been exposed to.  
-We are raising the bar on tech journal entries.  They should actually be useful, accessible, and exceptionally well-formatted.
