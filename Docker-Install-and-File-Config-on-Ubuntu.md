@@ -67,5 +67,60 @@ https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-o
 
  https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04
 
+<h3>Worpress Install</h3>
+<li>Create a new directory to hold the WordPress files. You can use the following command:</li><br>
+
+<code>mkdir wordpress</br>
+<li>Navigate to the new directory:</li><br>
+
+<code>cd wordpress</code>
+<li>Create a docker-compose.yml file in the current directory. You can use the following command to create a new file:</li><br>
+
+<code>touch docker-compose.yml</code>
+Open the docker-compose.yml file in a text editor and paste the following code:<br>
+
+<p>
+version: "3.9"
+
+services:
+  db:
+    image: mysql:5.7
+    volumes:
+      - db_data:/var/lib/mysql
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: wordpress
+      MYSQL_DATABASE: wordpress
+      MYSQL_USER: wordpress
+      MYSQL_PASSWORD: wordpress
+
+  wordpress:
+    depends_on:
+      - db
+    image: wordpress:latest
+    ports:
+      - "8000:80"
+    restart: always
+    environment:
+      WORDPRESS_DB_HOST: db:3306
+      WORDPRESS_DB_USER: wordpress
+      WORDPRESS_DB_PASSWORD: wordpress
+      WORDPRESS_DB_NAME: wordpress
+volumes:
+  db_data: {}
+</code>
+<p>This file contains the configuration for the database and the WordPress container. It will create two containers: one for the database and one for WordPress. The db container will use the mysql:5.7 image and will create a volume to store the database data. The wordpress container will use the wordpress:latest image, will depend on the db container, and will map port 8000 on the host to port 80 in the container. It will also set environment variables to connect to the database.</p>
+
+<li>Save the docker-compose.yml file and close the text editor.</li>
+
+<li>Start the containers using the following command:</li><br>
+<code>docker-compose up -d</code>
+This will download the necessary images, create the containers, and start them in the background. Wait for the containers to start up. You can monitor their status using the following command:<br>
+
+<code>docker-compose ps</code>
+This will show the status of the containers. Wait until both the db and wordpress containers show a status of "Up."
+
+Open a web browser and go to http://localhost:8000 or your webpage-designated port. This will open the WordPress installation page. Follow the instructions to complete the installation.
+
 <strong>Link for Creating a Wordpress Wiki on Ubuntu running Docker:</strong><br>
 https://github.com/docker/awesome-compose/tree/master/wordpress-mysql 
