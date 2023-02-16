@@ -54,10 +54,18 @@ This should return the new hostname that you've set.
 
 Updating the cloud configuration file will only preserve the current hostname on reboot. If you change the hostname again, you'll need to update the file again to ensure that it's preserved.
 
-<strong>Link for Creating a Wordpress Wiki on Ubuntu running Docker:</strong><br>
-https://github.com/docker/awesome-compose/tree/master/wordpress-mysql 
-
 <h2>Install and Use Docker on Ubuntu</h2>
-The following link walks through setting up docker on ubuntu:<br>
+Docker is a popular open-source platform that allows you to create, deploy, and run applications in containers. Containers are a lightweight way of packaging software applications along with their dependencies and libraries to ensure that they run consistently across different environments.The following link walks through setting up docker on ubuntu:<br>
+
+
 https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04
 
+<h3>Install Docker Compose</h3><br>
+<p>Docker Compose is a tool for defining and running multi-container Docker applications. It allows you to define a set of related Docker containers and their configuration in a single file, known as a Compose file. With a Compose file, you can specify the containers, networks, volumes, and environment variables required to run a complete application.</p><br>
+
+<p>Using Docker Compose, you can define all of the components of your application in a single file, making it easy to deploy and manage your application. Docker Compose is often used for developing and testing applications locally, but it can also be used to deploy applications to production environments.The following link walks through setting up docker-compose:</p><br>
+
+ https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04
+
+<strong>Link for Creating a Wordpress Wiki on Ubuntu running Docker:</strong><br>
+https://github.com/docker/awesome-compose/tree/master/wordpress-mysql 
