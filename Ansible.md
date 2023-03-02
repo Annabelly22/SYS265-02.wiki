@@ -8,3 +8,5 @@ To prepare Windows for automation, we must set the Default Shell for SSH to Powe
 Ansible specific configuration files and playbooks:
 
 [ansible.cfg](https://github.com/Annabelly22/SYS265-02/wiki/ansible.cfg) [inventory.txt](https://github.com/Annabelly22/SYS265-02/wiki/inventory.txt) [webmin.yml](https://github.com/Annabelly22/SYS265-02/wiki/webmin.yml) [webmin_ansible.yml](https://github.com/Annabelly22/SYS265-02/wiki/webmin_ansible.yml) [windows_software.yml](https://github.com/Annabelly22/SYS265-02/wiki/windows_software.yml)
+
+You should clearly document the commands used to install ansible on your controller, prepare linux and windows hosts for automation, as well as upload and link your various ansible specific configuration files and playbooks used in the course of this lab.
