@@ -53,3 +53,7 @@ Go through the normal configuration steps:<br>
 * Adjust your privacy settings by turning everything off when prompted<br>
 * Give wks01 a static IP address of 10.0.5.100, netmask of 255.255.255.0 and a gateway and DNS of 10.0.5.2 (your fw01 LAN interface).  <br>
 * Give your system a hostname of wks01-yourname.<br>
+
+## Setting up 2019 Server Core via Windows Command Line
+
+(https://learn.microsoft.com/en-us/windows-server/administration/server-core/server-core-sconfig)
